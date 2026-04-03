@@ -15,3 +15,5 @@ function BlogPost({ title, author, date, description}) {
 }
 
 export default BlogPost;
+
+// BlogPost component with props
