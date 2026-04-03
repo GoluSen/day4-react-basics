@@ -17,3 +17,5 @@ function ProductCard({name,price,category}) {
 }
 
 export default ProductCard;
+
+// Reusable ProductCard component with props
