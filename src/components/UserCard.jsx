@@ -16,3 +16,5 @@ function UserCard({name,email,city,age}) {
     )
 }
 export default UserCard;
+
+// Reusable UserCard component with props
